@@ -4,3 +4,6 @@
 - Flexbox & Component Alignment (`about.html`): Used Flexbox to structure button groups and improve the overall visual hierarchy and page layout.
 - Responsive Web Design:Implemented layout adjustments to ensure pages adapt cleanly across different screen sizes and mobile viewports.
 - Learning how to use the MySQL program
+- Visual Schema Design:Learned how to design tables, define columns and data types (`INT`, `VARCHAR`, `YEAR`), and set primary keys (`PK`), not-null constraints (`NN`), and auto-increment (`AI`) properties in MySQL Workbench EER diagrams.
+- Relationship Mapping (`1:N` & 3NF):Mapped relationships between tables (`kitalar`, `ulkeler`, `yazar`, `kitapturleri`, `kitaplar`) using non-identifying `1:N` connections and foreign keys while keeping the schema aligned with Third Normal Form (3NF)
+- Forward Engineering & Data Entry:** Applied diagram changes to the database via Forward Engineering and moved into populating tables with standardized records.
