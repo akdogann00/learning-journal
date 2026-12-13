@@ -1,3 +1,5 @@
 - Starting School SQL Project.
 - Selectors & Core Styling: Practiced the fundamentals of how CSS works, applying basic styles using element, class, and ID selectors.
 - Table Layout & Micro-Interactions: Styled table containers, refined column alignments, and added row `hover` effects with smooth `transition` animations for better readability.
+- Flexbox & Component Alignment (`about.html`): Used Flexbox to structure button groups and improve the overall visual hierarchy and page layout.
+- Responsive Web Design:Implemented layout adjustments to ensure pages adapt cleanly across different screen sizes and mobile viewports.
