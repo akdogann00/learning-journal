@@ -1,4 +1,4 @@
-- Starting School SQL Project.
+- Starting School SQL Project & Starting School C# Project
 - Selectors & Core Styling: Practiced the fundamentals of how CSS works, applying basic styles using element, class, and ID selectors.
 - Table Layout & Micro-Interactions: Styled table containers, refined column alignments, and added row `hover` effects with smooth `transition` animations for better readability.
 - Flexbox & Component Alignment (`about.html`): Used Flexbox to structure button groups and improve the overall visual hierarchy and page layout.
@@ -6,4 +6,4 @@
 - Learning how to use the MySQL program
 - Visual Schema Design:Learned how to design tables, define columns and data types (`INT`, `VARCHAR`, `YEAR`), and set primary keys (`PK`), not-null constraints (`NN`), and auto-increment (`AI`) properties in MySQL Workbench EER diagrams.
 - Relationship Mapping (`1:N` & 3NF):Mapped relationships between tables (`kitalar`, `ulkeler`, `yazar`, `kitapturleri`, `kitaplar`) using non-identifying `1:N` connections and foreign keys while keeping the schema aligned with Third Normal Form (3NF)
-- Forward Engineering & Data Entry:** Applied diagram changes to the database via Forward Engineering and moved into populating tables with standardized records.
+- Forward Engineering & Data Entry: Applied diagram changes to the database via Forward Engineering and moved into populating tables with standardized records.
