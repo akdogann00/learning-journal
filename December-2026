@@ -1,4 +1,6 @@
 - Starting University SQL Project & University School C# Project
+
+**(SQL)**
 - Selectors & Core Styling: Practiced the fundamentals of how CSS works, applying basic styles using element, class, and ID selectors.
 - Table Layout & Micro-Interactions: Styled table containers, refined column alignments, and added row `hover` effects with smooth `transition` animations for better readability.
 - Flexbox & Component Alignment (`about.html`): Used Flexbox to structure button groups and improve the overall visual hierarchy and page layout.
@@ -9,6 +11,8 @@
 - Forward Engineering & Data Entry: Applied diagram changes to the database via Forward Engineering and moved into populating tables with standardized records.
 - 3NF Normalization:Structured tables (`kitalar`, `ulkeler`, `yazar`, `kitapturleri`, `kitaplar`) to avoid repeating data and keep non-key attributes directly tied to primary keys.
 - Foreign Keys & Relationships: Connected tables using `1:N` relationships so each record references valid parent entries (`yazar_idYazar`, `kitapturleri_idkitapturler`).
+- **Consistent Data Types & Naming:** Standardised column types (`INT`, `VARCHAR(150)`) and kept book titles in English for consistency across records.
+**(Windows Forma)**
 - User Type Selection: Allows switching between Student and Standard fare profiles using `RadioButton` controls.
 - Balance Top-Up: Quick balance reload options (50 TL, 100 TL, 200 TL) with real-time balance updates on the interface.
 - Fare & Transit Simulation: Deducts fares dynamically based on user status and available balance.
