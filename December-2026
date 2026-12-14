@@ -1,4 +1,4 @@
-- Starting School SQL Project & Starting School C# Project
+- Starting University SQL Project & University School C# Project
 - Selectors & Core Styling: Practiced the fundamentals of how CSS works, applying basic styles using element, class, and ID selectors.
 - Table Layout & Micro-Interactions: Styled table containers, refined column alignments, and added row `hover` effects with smooth `transition` animations for better readability.
 - Flexbox & Component Alignment (`about.html`): Used Flexbox to structure button groups and improve the overall visual hierarchy and page layout.
@@ -7,3 +7,5 @@
 - Visual Schema Design:Learned how to design tables, define columns and data types (`INT`, `VARCHAR`, `YEAR`), and set primary keys (`PK`), not-null constraints (`NN`), and auto-increment (`AI`) properties in MySQL Workbench EER diagrams.
 - Relationship Mapping (`1:N` & 3NF):Mapped relationships between tables (`kitalar`, `ulkeler`, `yazar`, `kitapturleri`, `kitaplar`) using non-identifying `1:N` connections and foreign keys while keeping the schema aligned with Third Normal Form (3NF)
 - Forward Engineering & Data Entry: Applied diagram changes to the database via Forward Engineering and moved into populating tables with standardized records.
+- User Type Selection: Allows switching between Student and Standard fare profiles using `RadioButton` controls.
+- Balance Top-Up: Quick balance reload options (50 TL, 100 TL, 200 TL) with real-time balance updates on the interface.
