@@ -18,6 +18,8 @@
 - Fare & Transit Simulation: Deducts fares dynamically based on user status and available balance.
 - UI State Management: Controls button availability (`Enabled` state) depending on balance sufficiency and user selection, alongside a one-click reset function.
 - Input Validation & Alerts: Added basic condition checks and `MessageBox` warnings to handle insufficient balance or missing selections.
+- Event-Driven Programming: Practiced working with `Click`, `CheckedChanged`, and `Form_Load` events to coordinate interface updates.
+- Additional Practice Apps: Built smaller Windows Forms exercises (such as a grocery basket list with `ListBox`, grade average calculator, and age calculator) to practice working with standard controls.
 **(CSS)**
 - Page Layout & Spacing: Used `margin`, `padding`, and basic box-model properties to keep sections separated and make the pages easier to read.
 - Card Layouts: Styled project and content blocks as simple cards with borders, background colors, and consistent spacing.
