@@ -17,3 +17,6 @@
 - Balance Top-Up: Quick balance reload options (50 TL, 100 TL, 200 TL) with real-time balance updates on the interface.
 - Fare & Transit Simulation: Deducts fares dynamically based on user status and available balance.
 - UI State Management: Controls button availability (`Enabled` state) depending on balance sufficiency and user selection, alongside a one-click reset function.
+**(CSS)**
+- Page Layout & Spacing: Used `margin`, `padding`, and basic box-model properties to keep sections separated and make the pages easier to read.
+- Card Layouts: Styled project and content blocks as simple cards with borders, background colors, and consistent spacing.
