@@ -20,5 +20,7 @@
 **(CSS)**
 - Page Layout & Spacing: Used `margin`, `padding`, and basic box-model properties to keep sections separated and make the pages easier to read.
 - Card Layouts: Styled project and content blocks as simple cards with borders, background colors, and consistent spacing.
-- Tables & Hover Effects:** Formatted HTML tables for better readability and added `:hover` states to rows and links so the page responds to user interaction.
-- Image Gallery & Alignment:** Practiced sizing and aligning images cleanly without breaking the surrounding text or layout.
+- Tables & Hover Effects: Formatted HTML tables for better readability and added `:hover` states to rows and links so the page responds to user interaction.
+- Image Gallery & Alignment: Practiced sizing and aligning images cleanly without breaking the surrounding text or layout.
+- Responsive Design (`@media`): Added basic `@media` queries to adjust layouts on smaller screens so elements do not overflow or overlap.
+- Debugging & Trial-and-Error: Whenever a layout broke or an alignment looked off, I inspected the rules one by one to see which property was overriding another.
