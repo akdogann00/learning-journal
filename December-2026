@@ -12,6 +12,7 @@
 - 3NF Normalization:Structured tables (`kitalar`, `ulkeler`, `yazar`, `kitapturleri`, `kitaplar`) to avoid repeating data and keep non-key attributes directly tied to primary keys.
 - Foreign Keys & Relationships: Connected tables using `1:N` relationships so each record references valid parent entries (`yazar_idYazar`, `kitapturleri_idkitapturler`).
 - **Consistent Data Types & Naming:** Standardised column types (`INT`, `VARCHAR(150)`) and kept book titles in English for consistency across records.
+- Once all tables were populated, basic selection, sorting, filtering, aggregation, and `JOIN` queries were run to verify the data and inspect relationships:
 **(Windows Forma)**
 - User Type Selection: Allows switching between Student and Standard fare profiles using `RadioButton` controls.
 - Balance Top-Up: Quick balance reload options (50 TL, 100 TL, 200 TL) with real-time balance updates on the interface.
