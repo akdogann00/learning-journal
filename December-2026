@@ -14,7 +14,8 @@
 - Consistent Data Types & Naming: Standardised column types (`INT`, `VARCHAR(150)`) and kept book titles in English for consistency across records.
 - Once all tables were populated, basic selection, sorting, filtering, aggregation, and `JOIN` queries were run to verify the data and inspect relationships:
 - Listing and Ordering: Retrieving author names and ordering books by publication year.
-- Filtering (`WHERE`, `IN`, `LIKE`, `BETWEEN`):** Filtering authors by country ID, searching book titles with pattern matching, and querying books within a publication year range.
+- Filtering (`WHERE`, `IN`, `LIKE`, `BETWEEN`): Filtering authors by country ID, searching book titles with pattern matching, and querying books within a publication year range.
+- Aggregation (`COUNT`, `GROUP BY`): Counting authors per country and books per author.
 **(Windows Forma)**
 - User Type Selection: Allows switching between Student and Standard fare profiles using `RadioButton` controls.
 - Balance Top-Up: Quick balance reload options (50 TL, 100 TL, 200 TL) with real-time balance updates on the interface.
