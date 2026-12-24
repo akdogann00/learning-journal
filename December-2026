@@ -17,7 +17,7 @@
 - Filtering (`WHERE`, `IN`, `LIKE`, `BETWEEN`): Filtering authors by country ID, searching book titles with pattern matching, and querying books within a publication year range.
 - Aggregation (`COUNT`, `GROUP BY`): Counting authors per country and books per author.
 - Table Joins (`JOIN`): Combining `kitaplar`, `yazar`, `ulkeler`, and `kitalar` using table aliases to display book and author details, and filtering authors located in Europe and Asia.
-**(Windows Forma)**
+**(Windows Forms)**
 - User Type Selection: Allows switching between Student and Standard fare profiles using `RadioButton` controls.
 - Balance Top-Up: Quick balance reload options (50 TL, 100 TL, 200 TL) with real-time balance updates on the interface.
 - Fare & Transit Simulation: Deducts fares dynamically based on user status and available balance.
@@ -32,3 +32,5 @@
 - Image Gallery & Alignment: Practiced sizing and aligning images cleanly without breaking the surrounding text or layout.
 - Responsive Design (`@media`): Added basic `@media` queries to adjust layouts on smaller screens so elements do not overflow or overlap.
 - Debugging & Trial-and-Error: Whenever a layout broke or an alignment looked off, I inspected the rules one by one to see which property was overriding another.
+**(C++)**
+In C++, completed small exercises (`47`–`51`) practicing arithmetic on array elements (adding, subtracting, multiplying, doubling) and swapping the first and last elements with a `temp` variable.
