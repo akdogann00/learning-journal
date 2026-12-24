@@ -32,5 +32,6 @@
 - Image Gallery & Alignment: Practiced sizing and aligning images cleanly without breaking the surrounding text or layout.
 - Responsive Design (`@media`): Added basic `@media` queries to adjust layouts on smaller screens so elements do not overflow or overlap.
 - Debugging & Trial-and-Error: Whenever a layout broke or an alignment looked off, I inspected the rules one by one to see which property was overriding another.
+- Noted that string interpolation (`$"{...}"`) reads more cleanly than `+` concatenation, and a trailing comma in an array initializer is valid in C#.
 **(C++)**
 In C++, completed small exercises (`47`–`51`) practicing arithmetic on array elements (adding, subtracting, multiplying, doubling) and swapping the first and last elements with a `temp` variable.
