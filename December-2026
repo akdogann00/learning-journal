@@ -35,3 +35,5 @@
 - Noted that string interpolation (`$"{...}"`) reads more cleanly than `+` concatenation, and a trailing comma in an array initializer is valid in C#.
 **(C++)**
 In C++, completed small exercises (`47`–`51`) practicing arithmetic on array elements (adding, subtracting, multiplying, doubling) and swapping the first and last elements with a `temp` variable.
+**(LinkedIn)**
+Reached 100th Connections
