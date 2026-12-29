@@ -38,7 +38,8 @@
 - Debugging & Trial-and-Error: Whenever a layout broke or an alignment looked off, I inspected the rules one by one to see which property was overriding another.
 - Noted that string interpolation (`$"{...}"`) reads more cleanly than `+` concatenation, and a trailing comma in an array initializer is valid in C#.
 **(C++)**
-In C++, completed small exercises (`47`–`51`) practicing arithmetic on array elements (adding, subtracting, multiplying, doubling) and swapping the first and last elements with a `temp` variable.
+- In C++, completed small exercises (`47`–`51`) practicing arithmetic on array elements (adding, subtracting, multiplying, doubling) and swapping the first and last elements with a `temp` variable.
+- Reinforced that a `temp` variable holding a single value is `int temp`, not `int temp[]`.
 **(LinkedIn)**
 Reached 50th Connections
 Reached 100th Connections
