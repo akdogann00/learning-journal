@@ -23,6 +23,7 @@
 - Reorganized the `sql-practice` repository into topic-based folders (`A. Ogrenciler` through `H. Peynircesitleri`) for easier navigation.
 - Updated `README.md` in English to match the new folder structure and outline core topics (`CREATE TABLE`, `INSERT INTO`, `SELECT`, `WHERE`, `PRIMARY KEY`) and goals.
 - sql-practice — Reorganized into topic-based folders (`A. Ogrenciler` through `H. Peynircesitleri`)
+- Added basic sql queries
 **(Windows Forms)**
 - User Type Selection: Allows switching between Student and Standard fare profiles using `RadioButton` controls.
 - Balance Top-Up: Quick balance reload options (50 TL, 100 TL, 200 TL) with real-time balance updates on the interface.
